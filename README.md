@@ -9,6 +9,7 @@ Each skill is a folder with a `SKILL.md` file: plain-language instructions that 
 | Skill | What it does |
 |---|---|
 | [cro-website](skills/cro-website/SKILL.md) | Reviews a landing page, pricing page, feature page or lead form across 7 conversion dimensions (value proposition, headline, CTA, visual hierarchy, trust, objections, friction). Returns quick wins, high-impact changes, A/B test ideas and copy alternatives. Includes detailed form CRO guidance and experiment ideas by page type. |
+| [competitive-ads-extractor](skills/competitive-ads-extractor/SKILL.md) | Pulls competitors' ads from ad libraries (Meta, LinkedIn and others) and analyzes the pain points, use cases, creative patterns and copy they rely on, then turns them into angles and test ideas for your own campaigns. |
 
 ## Audits and reports
 
